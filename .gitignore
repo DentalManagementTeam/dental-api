@@ -1,0 +1,22 @@
+
+# Build output
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Local configuration
+appsettings.Local.json
+appsettings.Development.Local.json
+*.slnLaunch.user
