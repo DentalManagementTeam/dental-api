@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>DMS.Domain</RootNamespace>
+    <AssemblyName>DMS.Domain</AssemblyName>
+  </PropertyGroup>
+</Project>
